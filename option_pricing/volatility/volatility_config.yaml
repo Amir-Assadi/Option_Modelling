@@ -1,0 +1,7 @@
+window: 252   # trailing window in days for historical volatility calculation
+output_dir: "d:\\Option_Modelling\\option_pricing\\volatility\\vol"
+cache_ttl_days: 1
+
+ewma_lambda: 0.94  # EWMA decay factor
+garch_p: 1         # GARCH p parameter
+garch_q: 1         # GARCH q parameter

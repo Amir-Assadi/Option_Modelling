@@ -1,0 +1,15 @@
+start_date: "2021-01-01"
+end_date: "2025-08-24"
+
+# Stock symbol for option / dividend
+stock: "NVDA"
+
+options:
+  expirations: "all"
+
+risk_free:
+  USD: "^IRX"   # US risk-free rate 
+
+cache_dir: "d:\\Option_Modelling\\option_pricing\\instruments\\cache"
+cache_ttl_days: 1
+output_dir: "d:\\Option_Modelling\\option_pricing\\instruments\\histor_data"

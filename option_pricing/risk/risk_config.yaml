@@ -1,0 +1,4 @@
+window: 504
+confidence: 0.99
+risk_output_dir: "d:\\Option_Modelling\\option_pricing\\risk\\results"
+mc_paths: 1000
